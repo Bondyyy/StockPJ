@@ -15,9 +15,11 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Collected data
-Data/
 *.csv
 *.parquet
+!Data/
+!Data/**/*.csv
+!Data/**/*.parquet
 
 # IDE
 .vscode/

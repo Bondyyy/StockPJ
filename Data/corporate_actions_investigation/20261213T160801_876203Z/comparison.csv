@@ -1,0 +1,5 @@
+﻿source,rows,status,exact_duplicates,symbols,earliest_observed_ex_date,latest_observed_ex_date,ex_date_present,published_date_present,raw_ratio_present,event_types_sample
+dnse,0,NO_OBSERVATIONS (see tests),,,,,,,,
+vietstock,15,,0.0,2.0,2022-03-03,2026-06-15,8.0,15.0,4.0,4.0
+ssi,0,NO_OBSERVATIONS (see tests),,,,,,,,
+vsdc,0,NO_OBSERVATIONS (see tests),,,,,,,,

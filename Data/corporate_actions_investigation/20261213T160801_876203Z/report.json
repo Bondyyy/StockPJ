@@ -1,0 +1,263 @@
+{
+  "run": "20261213T160801_876203Z",
+  "scope": "bounded source investigation; not production",
+  "tests": [
+    {
+      "source": "dnse",
+      "test": "snapshot",
+      "status": "ERROR",
+      "rows": 0,
+      "note": "ValueError",
+      "http": null
+    },
+    {
+      "source": "vietstock",
+      "test": "VCB 2022-01-01 2022-09-20",
+      "status": "OK",
+      "rows": 4,
+      "note": "reported total=4",
+      "http": 200
+    },
+    {
+      "source": "vietstock",
+      "test": "HPG 2012-01-01 2012-12-31",
+      "status": "ERROR",
+      "rows": 0,
+      "note": "ValueError",
+      "http": null
+    },
+    {
+      "source": "vietstock",
+      "test": "HPG 2016-01-01 2016-12-31",
+      "status": "ERROR",
+      "rows": 0,
+      "note": "ValueError",
+      "http": null
+    },
+    {
+      "source": "vietstock",
+      "test": "HPG 2020-01-01 2020-12-31",
+      "status": "ERROR",
+      "rows": 0,
+      "note": "ValueError",
+      "http": null
+    },
+    {
+      "source": "vietstock",
+      "test": "HPG 2024-01-01 2024-12-31",
+      "status": "ERROR",
+      "rows": 0,
+      "note": "ValueError",
+      "http": null
+    },
+    {
+      "source": "vietstock",
+      "test": "HPG 2026-01-01 2026-12-13",
+      "status": "ERROR",
+      "rows": 0,
+      "note": "ValueError",
+      "http": null
+    },
+    {
+      "source": "vietstock",
+      "test": "ACB 2012-01-01 2012-12-31",
+      "status": "NO_DATA",
+      "rows": 0,
+      "note": "reported total=None",
+      "http": 200
+    },
+    {
+      "source": "vietstock",
+      "test": "ACB 2016-01-01 2016-12-31",
+      "status": "NO_DATA",
+      "rows": 0,
+      "note": "reported total=None",
+      "http": 200
+    },
+    {
+      "source": "vietstock",
+      "test": "ACB 2020-01-01 2020-12-31",
+      "status": "NO_DATA",
+      "rows": 0,
+      "note": "reported total=None",
+      "http": 200
+    },
+    {
+      "source": "vietstock",
+      "test": "ACB 2024-01-01 2024-12-31",
+      "status": "OK",
+      "rows": 6,
+      "note": "reported total=6",
+      "http": 200
+    },
+    {
+      "source": "vietstock",
+      "test": "ACB 2026-01-01 2026-12-13",
+      "status": "OK",
+      "rows": 5,
+      "note": "reported total=5",
+      "http": 200
+    },
+    {
+      "source": "vietstock",
+      "test": "FPT 2012-01-01 2012-12-31",
+      "status": "ERROR",
+      "rows": 0,
+      "note": "ValueError",
+      "http": null
+    },
+    {
+      "source": "vietstock",
+      "test": "FPT 2016-01-01 2016-12-31",
+      "status": "ERROR",
+      "rows": 0,
+      "note": "ValueError",
+      "http": null
+    },
+    {
+      "source": "vietstock",
+      "test": "FPT 2020-01-01 2020-12-31",
+      "status": "ERROR",
+      "rows": 0,
+      "note": "ValueError",
+      "http": null
+    },
+    {
+      "source": "vietstock",
+      "test": "FPT 2024-01-01 2024-12-31",
+      "status": "ERROR",
+      "rows": 0,
+      "note": "ValueError",
+      "http": null
+    },
+    {
+      "source": "vietstock",
+      "test": "FPT 2026-01-01 2026-12-13",
+      "status": "ERROR",
+      "rows": 0,
+      "note": "ValueError",
+      "http": null
+    },
+    {
+      "source": "vsdc",
+      "test": "public_html",
+      "status": "SKIPPED",
+      "rows": 0,
+      "note": "Review terms / robots and enable RUN_VSDC; manual links above",
+      "http": null
+    },
+    {
+      "source": "ssi",
+      "test": "auth",
+      "status": "SKIPPED",
+      "rows": 0,
+      "note": "Missing SSI_API_KEY / SSI_API_SECRET",
+      "http": null
+    }
+  ],
+  "comparison": [
+    {
+      "source": "dnse",
+      "rows": 0,
+      "status": "NO_OBSERVATIONS (see tests)",
+      "exact_duplicates": null,
+      "symbols": null,
+      "earliest_observed_ex_date": null,
+      "latest_observed_ex_date": null,
+      "ex_date_present": null,
+      "published_date_present": null,
+      "raw_ratio_present": null,
+      "event_types_sample": null
+    },
+    {
+      "source": "vietstock",
+      "rows": 15,
+      "status": null,
+      "exact_duplicates": 0.0,
+      "symbols": 2.0,
+      "earliest_observed_ex_date": "2022-03-03",
+      "latest_observed_ex_date": "2026-06-15",
+      "ex_date_present": 8.0,
+      "published_date_present": 15.0,
+      "raw_ratio_present": 4.0,
+      "event_types_sample": 4.0
+    },
+    {
+      "source": "ssi",
+      "rows": 0,
+      "status": "NO_OBSERVATIONS (see tests)",
+      "exact_duplicates": null,
+      "symbols": null,
+      "earliest_observed_ex_date": null,
+      "latest_observed_ex_date": null,
+      "ex_date_present": null,
+      "published_date_present": null,
+      "raw_ratio_present": null,
+      "event_types_sample": null
+    },
+    {
+      "source": "vsdc",
+      "rows": 0,
+      "status": "NO_OBSERVATIONS (see tests)",
+      "exact_duplicates": null,
+      "symbols": null,
+      "earliest_observed_ex_date": null,
+      "latest_observed_ex_date": null,
+      "ex_date_present": null,
+      "published_date_present": null,
+      "raw_ratio_present": null,
+      "event_types_sample": null
+    }
+  ],
+  "recommendation": [
+    {
+      "source": "dnse",
+      "cost": "Gói hiện tại: kiểm tra điều khoản",
+      "role": "Daily snapshot candidate",
+      "observed_rows": 0,
+      "test_statuses": [
+        "ERROR"
+      ],
+      "decision": "UNVERIFIED / no observations"
+    },
+    {
+      "source": "vietstock",
+      "cost": "Demo; production: yêu cầu báo giá",
+      "role": "History candidate; demo not production",
+      "observed_rows": 15,
+      "test_statuses": [
+        "ERROR",
+        "NO_DATA",
+        "OK"
+      ],
+      "decision": "CANDIDATE / needs validation"
+    },
+    {
+      "source": "vsdc",
+      "cost": "Website công khai; quyền lưu trữ/tái sử dụng chưa xác minh",
+      "role": "Official validation",
+      "observed_rows": 0,
+      "test_statuses": [
+        "SKIPPED"
+      ],
+      "decision": "UNVERIFIED / no observations"
+    },
+    {
+      "source": "ssi",
+      "cost": "FAQ: chưa thu phí FastConnect; xác minh điều khoản",
+      "role": "History candidate",
+      "observed_rows": 0,
+      "test_statuses": [
+        "SKIPPED"
+      ],
+      "decision": "UNVERIFIED / no observations"
+    }
+  ],
+  "limitations": [
+    "Demo may be restricted or static",
+    "Sampled historical windows do not prove retention limit",
+    "VSDC HTML not exhaustive; manual validation required",
+    "No independent completeness or rights/license verification",
+    "Cross-source matches by symbol/ex-date require manual event matching"
+  ]
+}

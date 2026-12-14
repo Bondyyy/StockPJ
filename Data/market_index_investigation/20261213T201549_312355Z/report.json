@@ -1,0 +1,2595 @@
+{
+  "requested_start": "2012-01-01",
+  "requested_end": "2026-12-13",
+  "http_requests": 251,
+  "stopped": false,
+  "full_history_enabled": true,
+  "full_windows_planned": 183,
+  "full_windows_attempted": 183,
+  "observations": 6507,
+  "clean_rows": 6118,
+  "identical_duplicates_removed": 389,
+  "conflicting_keys": 0,
+  "invalid_observations": 15,
+  "detail_rows": 1146,
+  "indices": [
+    {
+      "index_symbol": "VNINDEX",
+      "rows": 3800,
+      "earliest": "2007-04-02",
+      "latest": "2026-12-11",
+      "recent_status": "OK",
+      "full_windows_attempted": 61,
+      "full_windows_ok": 52,
+      "full_windows_no_data": 0,
+      "full_windows_other": 9,
+      "invalid_observations": 15,
+      "conflict_rows": 0,
+      "zero_volume_rows": 0
+    },
+    {
+      "index_symbol": "VN30",
+      "rows": 1615,
+      "earliest": "2020-05-11",
+      "latest": "2026-12-11",
+      "recent_status": "OK",
+      "full_windows_attempted": 61,
+      "full_windows_ok": 27,
+      "full_windows_no_data": 34,
+      "full_windows_other": 0,
+      "invalid_observations": 0,
+      "conflict_rows": 0,
+      "zero_volume_rows": 0
+    },
+    {
+      "index_symbol": "VN100",
+      "rows": 322,
+      "earliest": "2025-08-27",
+      "latest": "2026-12-11",
+      "recent_status": "OK",
+      "full_windows_attempted": 61,
+      "full_windows_ok": 6,
+      "full_windows_no_data": 55,
+      "full_windows_other": 0,
+      "invalid_observations": 0,
+      "conflict_rows": 0,
+      "zero_volume_rows": 0
+    },
+    {
+      "index_symbol": "HNX",
+      "rows": 111,
+      "earliest": "2020-05-11",
+      "latest": "2026-12-11",
+      "recent_status": "OK",
+      "full_windows_attempted": 0,
+      "full_windows_ok": 0,
+      "full_windows_no_data": 0,
+      "full_windows_other": 0,
+      "invalid_observations": 0,
+      "conflict_rows": 0,
+      "zero_volume_rows": 0
+    },
+    {
+      "index_symbol": "UPCOM",
+      "rows": 52,
+      "earliest": "2020-05-11",
+      "latest": "2026-12-11",
+      "recent_status": "OK",
+      "full_windows_attempted": 0,
+      "full_windows_ok": 0,
+      "full_windows_no_data": 0,
+      "full_windows_other": 0,
+      "invalid_observations": 0,
+      "conflict_rows": 0,
+      "zero_volume_rows": 0
+    },
+    {
+      "index_symbol": "HNX30",
+      "rows": 111,
+      "earliest": "2020-05-11",
+      "latest": "2026-12-11",
+      "recent_status": "OK",
+      "full_windows_attempted": 0,
+      "full_windows_ok": 0,
+      "full_windows_no_data": 0,
+      "full_windows_other": 0,
+      "invalid_observations": 0,
+      "conflict_rows": 0,
+      "zero_volume_rows": 0
+    },
+    {
+      "index_symbol": "VNXALLSHARE",
+      "rows": 50,
+      "earliest": "2020-05-11",
+      "latest": "2026-12-11",
+      "recent_status": "OK",
+      "full_windows_attempted": 0,
+      "full_windows_ok": 0,
+      "full_windows_no_data": 0,
+      "full_windows_other": 0,
+      "invalid_observations": 0,
+      "conflict_rows": 0,
+      "zero_volume_rows": 0
+    },
+    {
+      "index_symbol": "VNDIVIDEND",
+      "rows": 19,
+      "earliest": "2026-11-16",
+      "latest": "2026-12-11",
+      "recent_status": "OK",
+      "full_windows_attempted": 0,
+      "full_windows_ok": 0,
+      "full_windows_no_data": 0,
+      "full_windows_other": 0,
+      "invalid_observations": 0,
+      "conflict_rows": 0,
+      "zero_volume_rows": 0
+    },
+    {
+      "index_symbol": "VN50GROWTH",
+      "rows": 19,
+      "earliest": "2026-11-16",
+      "latest": "2026-12-11",
+      "recent_status": "OK",
+      "full_windows_attempted": 0,
+      "full_windows_ok": 0,
+      "full_windows_no_data": 0,
+      "full_windows_other": 0,
+      "invalid_observations": 0,
+      "conflict_rows": 0,
+      "zero_volume_rows": 0
+    },
+    {
+      "index_symbol": "VNMITECH",
+      "rows": 19,
+      "earliest": "2026-11-16",
+      "latest": "2026-12-11",
+      "recent_status": "OK",
+      "full_windows_attempted": 0,
+      "full_windows_ok": 0,
+      "full_windows_no_data": 0,
+      "full_windows_other": 0,
+      "invalid_observations": 0,
+      "conflict_rows": 0,
+      "zero_volume_rows": 0
+    }
+  ],
+  "coverage_comparison": [
+    {
+      "index_symbol": "VN30",
+      "overlap_start": "2020-05-11",
+      "overlap_end": "2026-12-11",
+      "dates_observed_only_in_vnindex": 2,
+      "examples": [
+        "2020-05-15",
+        "2025-04-03"
+      ]
+    },
+    {
+      "index_symbol": "VN100",
+      "overlap_start": "2025-08-27",
+      "overlap_end": "2026-12-11",
+      "dates_observed_only_in_vnindex": 0,
+      "examples": []
+    }
+  ],
+  "tests": [
+    {
+      "stage": "recent",
+      "symbol": "VNINDEX",
+      "from": "2026-11-14",
+      "to": "2026-12-13",
+      "rows": 19,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "recent",
+      "symbol": "VN30",
+      "from": "2026-11-14",
+      "to": "2026-12-13",
+      "rows": 19,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "recent",
+      "symbol": "VN100",
+      "from": "2026-11-14",
+      "to": "2026-12-13",
+      "rows": 19,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "recent",
+      "symbol": "HNX",
+      "from": "2026-11-14",
+      "to": "2026-12-13",
+      "rows": 19,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "recent",
+      "symbol": "UPCOM",
+      "from": "2026-11-14",
+      "to": "2026-12-13",
+      "rows": 19,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "recent",
+      "symbol": "HNX30",
+      "from": "2026-11-14",
+      "to": "2026-12-13",
+      "rows": 19,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "recent",
+      "symbol": "VNXALLSHARE",
+      "from": "2026-11-14",
+      "to": "2026-12-13",
+      "rows": 19,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "recent",
+      "symbol": "VNDIVIDEND",
+      "from": "2026-11-14",
+      "to": "2026-12-13",
+      "rows": 19,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "recent",
+      "symbol": "VN50GROWTH",
+      "from": "2026-11-14",
+      "to": "2026-12-13",
+      "rows": 19,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "recent",
+      "symbol": "VNMITECH",
+      "from": "2026-11-14",
+      "to": "2026-12-13",
+      "rows": 19,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNINDEX",
+      "from": "2007-04-01",
+      "to": "2007-06-29",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNINDEX",
+      "from": "2010-04-01",
+      "to": "2010-06-29",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNINDEX",
+      "from": "2012-04-01",
+      "to": "2012-06-29",
+      "rows": 62,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNINDEX",
+      "from": "2016-04-01",
+      "to": "2016-06-29",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNINDEX",
+      "from": "2020-04-01",
+      "to": "2020-06-29",
+      "rows": 56,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNINDEX",
+      "from": "2024-04-01",
+      "to": "2024-06-29",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN30",
+      "from": "2007-04-01",
+      "to": "2007-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN30",
+      "from": "2010-04-01",
+      "to": "2010-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN30",
+      "from": "2012-04-01",
+      "to": "2012-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN30",
+      "from": "2016-04-01",
+      "to": "2016-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN30",
+      "from": "2020-04-01",
+      "to": "2020-06-29",
+      "rows": 31,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN30",
+      "from": "2024-04-01",
+      "to": "2024-06-29",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN100",
+      "from": "2007-04-01",
+      "to": "2007-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN100",
+      "from": "2010-04-01",
+      "to": "2010-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN100",
+      "from": "2012-04-01",
+      "to": "2012-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN100",
+      "from": "2016-04-01",
+      "to": "2016-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN100",
+      "from": "2020-04-01",
+      "to": "2020-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN100",
+      "from": "2024-04-01",
+      "to": "2024-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "HNX",
+      "from": "2012-04-01",
+      "to": "2012-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "HNX",
+      "from": "2016-04-01",
+      "to": "2016-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "HNX",
+      "from": "2020-04-01",
+      "to": "2020-06-29",
+      "rows": 31,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "HNX",
+      "from": "2024-04-01",
+      "to": "2024-06-29",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "UPCOM",
+      "from": "2012-04-01",
+      "to": "2012-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "UPCOM",
+      "from": "2016-04-01",
+      "to": "2016-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "UPCOM",
+      "from": "2020-04-01",
+      "to": "2020-06-29",
+      "rows": 33,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "UPCOM",
+      "from": "2024-04-01",
+      "to": "2024-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "ERROR",
+      "error": "nextTime does not advance; verify pagination"
+    },
+    {
+      "stage": "probe",
+      "symbol": "HNX30",
+      "from": "2012-04-01",
+      "to": "2012-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "HNX30",
+      "from": "2016-04-01",
+      "to": "2016-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "HNX30",
+      "from": "2020-04-01",
+      "to": "2020-06-29",
+      "rows": 31,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "HNX30",
+      "from": "2024-04-01",
+      "to": "2024-06-29",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNXALLSHARE",
+      "from": "2012-04-01",
+      "to": "2012-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNXALLSHARE",
+      "from": "2016-04-01",
+      "to": "2016-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNXALLSHARE",
+      "from": "2020-04-01",
+      "to": "2020-06-29",
+      "rows": 31,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNXALLSHARE",
+      "from": "2024-04-01",
+      "to": "2024-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "ERROR",
+      "error": "nextTime does not advance; verify pagination"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNDIVIDEND",
+      "from": "2012-04-01",
+      "to": "2012-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNDIVIDEND",
+      "from": "2016-04-01",
+      "to": "2016-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNDIVIDEND",
+      "from": "2020-04-01",
+      "to": "2020-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNDIVIDEND",
+      "from": "2024-04-01",
+      "to": "2024-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN50GROWTH",
+      "from": "2012-04-01",
+      "to": "2012-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN50GROWTH",
+      "from": "2016-04-01",
+      "to": "2016-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN50GROWTH",
+      "from": "2020-04-01",
+      "to": "2020-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VN50GROWTH",
+      "from": "2024-04-01",
+      "to": "2024-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNMITECH",
+      "from": "2012-04-01",
+      "to": "2012-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNMITECH",
+      "from": "2016-04-01",
+      "to": "2016-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNMITECH",
+      "from": "2020-04-01",
+      "to": "2020-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "probe",
+      "symbol": "VNMITECH",
+      "from": "2024-04-01",
+      "to": "2024-06-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2026-09-15",
+      "to": "2026-12-13",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2026-09-15",
+      "to": "2026-12-13",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2026-09-15",
+      "to": "2026-12-13",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2026-06-17",
+      "to": "2026-09-14",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2026-06-17",
+      "to": "2026-09-14",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2026-06-17",
+      "to": "2026-09-14",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2026-03-19",
+      "to": "2026-06-16",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2026-03-19",
+      "to": "2026-06-16",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2026-03-19",
+      "to": "2026-06-16",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2025-12-19",
+      "to": "2026-03-18",
+      "rows": 57,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2025-12-19",
+      "to": "2026-03-18",
+      "rows": 57,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2025-12-19",
+      "to": "2026-03-18",
+      "rows": 57,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2025-09-20",
+      "to": "2025-12-18",
+      "rows": 64,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2025-09-20",
+      "to": "2025-12-18",
+      "rows": 64,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2025-09-20",
+      "to": "2025-12-18",
+      "rows": 64,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2025-06-22",
+      "to": "2025-09-19",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2025-06-22",
+      "to": "2025-09-19",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2025-06-22",
+      "to": "2025-09-19",
+      "rows": 16,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2025-03-24",
+      "to": "2025-06-21",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2025-03-24",
+      "to": "2025-06-21",
+      "rows": 60,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2025-03-24",
+      "to": "2025-06-21",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2024-12-24",
+      "to": "2025-03-23",
+      "rows": 58,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2024-12-24",
+      "to": "2025-03-23",
+      "rows": 58,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2024-12-24",
+      "to": "2025-03-23",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2024-09-25",
+      "to": "2024-12-23",
+      "rows": 64,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2024-09-25",
+      "to": "2024-12-23",
+      "rows": 64,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2024-09-25",
+      "to": "2024-12-23",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2024-06-27",
+      "to": "2024-09-24",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2024-06-27",
+      "to": "2024-09-24",
+      "rows": 62,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2024-06-27",
+      "to": "2024-09-24",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2024-03-29",
+      "to": "2024-06-26",
+      "rows": 60,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2024-03-29",
+      "to": "2024-06-26",
+      "rows": 60,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2024-03-29",
+      "to": "2024-06-26",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2023-12-30",
+      "to": "2024-03-28",
+      "rows": 58,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2023-12-30",
+      "to": "2024-03-28",
+      "rows": 58,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2023-12-30",
+      "to": "2024-03-28",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2023-10-01",
+      "to": "2023-12-29",
+      "rows": 65,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2023-10-01",
+      "to": "2023-12-29",
+      "rows": 65,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2023-10-01",
+      "to": "2023-12-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2023-07-03",
+      "to": "2023-09-30",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2023-07-03",
+      "to": "2023-09-30",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2023-07-03",
+      "to": "2023-09-30",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2023-04-04",
+      "to": "2023-07-02",
+      "rows": 60,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2023-04-04",
+      "to": "2023-07-02",
+      "rows": 60,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2023-04-04",
+      "to": "2023-07-02",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2023-01-04",
+      "to": "2023-04-03",
+      "rows": 59,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2023-01-04",
+      "to": "2023-04-03",
+      "rows": 59,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2023-01-04",
+      "to": "2023-04-03",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2022-10-06",
+      "to": "2023-01-03",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2022-10-06",
+      "to": "2023-01-03",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2022-10-06",
+      "to": "2023-01-03",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2022-07-08",
+      "to": "2022-10-05",
+      "rows": 62,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2022-07-08",
+      "to": "2022-10-05",
+      "rows": 62,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2022-07-08",
+      "to": "2022-10-05",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2022-04-09",
+      "to": "2022-07-07",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2022-04-09",
+      "to": "2022-07-07",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2022-04-09",
+      "to": "2022-07-07",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2022-01-09",
+      "to": "2022-04-08",
+      "rows": 60,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2022-01-09",
+      "to": "2022-04-08",
+      "rows": 60,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2022-01-09",
+      "to": "2022-04-08",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2021-10-11",
+      "to": "2022-01-08",
+      "rows": 64,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2021-10-11",
+      "to": "2022-01-08",
+      "rows": 64,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2021-10-11",
+      "to": "2022-01-08",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2021-07-13",
+      "to": "2021-10-10",
+      "rows": 59,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2021-07-13",
+      "to": "2021-10-10",
+      "rows": 59,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2021-07-13",
+      "to": "2021-10-10",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2021-04-14",
+      "to": "2021-07-12",
+      "rows": 60,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2021-04-14",
+      "to": "2021-07-12",
+      "rows": 60,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2021-04-14",
+      "to": "2021-07-12",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2021-01-14",
+      "to": "2021-04-13",
+      "rows": 48,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2021-01-14",
+      "to": "2021-04-13",
+      "rows": 48,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2021-01-14",
+      "to": "2021-04-13",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2020-10-16",
+      "to": "2021-01-13",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2020-10-16",
+      "to": "2021-01-13",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2020-10-16",
+      "to": "2021-01-13",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2020-07-18",
+      "to": "2020-10-15",
+      "rows": 54,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2020-07-18",
+      "to": "2020-10-15",
+      "rows": 54,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2020-07-18",
+      "to": "2020-10-15",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2020-04-19",
+      "to": "2020-07-17",
+      "rows": 56,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2020-04-19",
+      "to": "2020-07-17",
+      "rows": 43,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2020-04-19",
+      "to": "2020-07-17",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2020-01-20",
+      "to": "2020-04-18",
+      "rows": 59,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2020-01-20",
+      "to": "2020-04-18",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2020-01-20",
+      "to": "2020-04-18",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2019-10-22",
+      "to": "2020-01-19",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2019-10-22",
+      "to": "2020-01-19",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2019-10-22",
+      "to": "2020-01-19",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2019-07-24",
+      "to": "2019-10-21",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2019-07-24",
+      "to": "2019-10-21",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2019-07-24",
+      "to": "2019-10-21",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2019-04-25",
+      "to": "2019-07-23",
+      "rows": 58,
+      "invalid_rows": 3,
+      "pages": 1,
+      "status": "PARTIAL_INVALID"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2019-04-25",
+      "to": "2019-07-23",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2019-04-25",
+      "to": "2019-07-23",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2019-01-25",
+      "to": "2019-04-24",
+      "rows": 58,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2019-01-25",
+      "to": "2019-04-24",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2019-01-25",
+      "to": "2019-04-24",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2018-10-27",
+      "to": "2019-01-24",
+      "rows": 62,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2018-10-27",
+      "to": "2019-01-24",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2018-10-27",
+      "to": "2019-01-24",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2018-07-29",
+      "to": "2018-10-26",
+      "rows": 64,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2018-07-29",
+      "to": "2018-10-26",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2018-07-29",
+      "to": "2018-10-26",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2018-04-30",
+      "to": "2018-07-28",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2018-04-30",
+      "to": "2018-07-28",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2018-04-30",
+      "to": "2018-07-28",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2018-01-30",
+      "to": "2018-04-29",
+      "rows": 58,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2018-01-30",
+      "to": "2018-04-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2018-01-30",
+      "to": "2018-04-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2017-11-01",
+      "to": "2018-01-29",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2017-11-01",
+      "to": "2018-01-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2017-11-01",
+      "to": "2018-01-29",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2017-08-03",
+      "to": "2017-10-31",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2017-08-03",
+      "to": "2017-10-31",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2017-08-03",
+      "to": "2017-10-31",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2017-05-05",
+      "to": "2017-08-02",
+      "rows": 64,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2017-05-05",
+      "to": "2017-08-02",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2017-05-05",
+      "to": "2017-08-02",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2017-02-04",
+      "to": "2017-05-04",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2017-02-04",
+      "to": "2017-05-04",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2017-02-04",
+      "to": "2017-05-04",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2016-11-06",
+      "to": "2017-02-03",
+      "rows": 59,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2016-11-06",
+      "to": "2017-02-03",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2016-11-06",
+      "to": "2017-02-03",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2016-08-08",
+      "to": "2016-11-05",
+      "rows": 63,
+      "invalid_rows": 1,
+      "pages": 1,
+      "status": "PARTIAL_INVALID"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2016-08-08",
+      "to": "2016-11-05",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2016-08-08",
+      "to": "2016-11-05",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2016-05-10",
+      "to": "2016-08-07",
+      "rows": 64,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2016-05-10",
+      "to": "2016-08-07",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2016-05-10",
+      "to": "2016-08-07",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2016-02-10",
+      "to": "2016-05-09",
+      "rows": 58,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2016-02-10",
+      "to": "2016-05-09",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2016-02-10",
+      "to": "2016-05-09",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2015-11-12",
+      "to": "2016-02-09",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2015-11-12",
+      "to": "2016-02-09",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2015-11-12",
+      "to": "2016-02-09",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2015-08-14",
+      "to": "2015-11-11",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2015-08-14",
+      "to": "2015-11-11",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2015-08-14",
+      "to": "2015-11-11",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2015-05-16",
+      "to": "2015-08-13",
+      "rows": 64,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2015-05-16",
+      "to": "2015-08-13",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2015-05-16",
+      "to": "2015-08-13",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2015-02-15",
+      "to": "2015-05-15",
+      "rows": 52,
+      "invalid_rows": 3,
+      "pages": 1,
+      "status": "PARTIAL_INVALID"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2015-02-15",
+      "to": "2015-05-15",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2015-02-15",
+      "to": "2015-05-15",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2014-11-17",
+      "to": "2015-02-14",
+      "rows": 62,
+      "invalid_rows": 1,
+      "pages": 1,
+      "status": "PARTIAL_INVALID"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2014-11-17",
+      "to": "2015-02-14",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2014-11-17",
+      "to": "2015-02-14",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2014-08-19",
+      "to": "2014-11-16",
+      "rows": 62,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2014-08-19",
+      "to": "2014-11-16",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2014-08-19",
+      "to": "2014-11-16",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2014-05-21",
+      "to": "2014-08-18",
+      "rows": 64,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2014-05-21",
+      "to": "2014-08-18",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2014-05-21",
+      "to": "2014-08-18",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2014-02-20",
+      "to": "2014-05-20",
+      "rows": 59,
+      "invalid_rows": 1,
+      "pages": 1,
+      "status": "PARTIAL_INVALID"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2014-02-20",
+      "to": "2014-05-20",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2014-02-20",
+      "to": "2014-05-20",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2013-11-22",
+      "to": "2014-02-19",
+      "rows": 56,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2013-11-22",
+      "to": "2014-02-19",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2013-11-22",
+      "to": "2014-02-19",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2013-08-24",
+      "to": "2013-11-21",
+      "rows": 63,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2013-08-24",
+      "to": "2013-11-21",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2013-08-24",
+      "to": "2013-11-21",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2013-05-26",
+      "to": "2013-08-23",
+      "rows": 62,
+      "invalid_rows": 3,
+      "pages": 1,
+      "status": "PARTIAL_INVALID"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2013-05-26",
+      "to": "2013-08-23",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2013-05-26",
+      "to": "2013-08-23",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2013-02-25",
+      "to": "2013-05-25",
+      "rows": 61,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2013-02-25",
+      "to": "2013-05-25",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2013-02-25",
+      "to": "2013-05-25",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2012-11-27",
+      "to": "2013-02-24",
+      "rows": 57,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2012-11-27",
+      "to": "2013-02-24",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2012-11-27",
+      "to": "2013-02-24",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2012-08-29",
+      "to": "2012-11-26",
+      "rows": 62,
+      "invalid_rows": 1,
+      "pages": 1,
+      "status": "PARTIAL_INVALID"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2012-08-29",
+      "to": "2012-11-26",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2012-08-29",
+      "to": "2012-11-26",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2012-05-31",
+      "to": "2012-08-28",
+      "rows": 64,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "OK"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2012-05-31",
+      "to": "2012-08-28",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2012-05-31",
+      "to": "2012-08-28",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2012-03-02",
+      "to": "2012-05-30",
+      "rows": 60,
+      "invalid_rows": 1,
+      "pages": 1,
+      "status": "PARTIAL_INVALID"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2012-03-02",
+      "to": "2012-05-30",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2012-03-02",
+      "to": "2012-05-30",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VNINDEX",
+      "from": "2012-01-01",
+      "to": "2012-03-01",
+      "rows": 37,
+      "invalid_rows": 1,
+      "pages": 1,
+      "status": "PARTIAL_INVALID"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN30",
+      "from": "2012-01-01",
+      "to": "2012-03-01",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "full_history",
+      "symbol": "VN100",
+      "from": "2012-01-01",
+      "to": "2012-03-01",
+      "rows": 0,
+      "invalid_rows": 0,
+      "pages": 1,
+      "status": "NO_DATA"
+    },
+    {
+      "stage": "detail",
+      "symbol": "VNINDEX",
+      "from": "2026-12-11",
+      "to": "2026-12-11",
+      "rows": 382,
+      "status": "OK"
+    },
+    {
+      "stage": "detail",
+      "symbol": "VN30",
+      "from": "2026-12-11",
+      "to": "2026-12-11",
+      "rows": 382,
+      "status": "OK"
+    },
+    {
+      "stage": "detail",
+      "symbol": "VN100",
+      "from": "2026-12-11",
+      "to": "2026-12-11",
+      "rows": 382,
+      "status": "OK"
+    }
+  ],
+  "note": "Investigation only; sample coverage is not complete history, no independent cross-check, volume semantics and licensing unverified."
+}

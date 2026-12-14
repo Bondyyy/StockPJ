@@ -1,0 +1,321 @@
+{
+  "corporateActions": [
+    {
+      "symbol": "SFI",
+      "name": "Thưởng cổ phiếu",
+      "exDate": "2026-12-14",
+      "recordDate": "2026-12-15",
+      "processDate": "",
+      "description": "Thưởng cổ phiếu tỷ lệ 1000:70"
+    },
+    {
+      "symbol": "ACE",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-14",
+      "recordDate": "2026-12-15",
+      "processDate": "2027-01-15",
+      "description": "Trả cổ tức năm 2026 bằng tiền 1000 đồng/CP"
+    },
+    {
+      "symbol": "CKG",
+      "name": "Lấy ý kiến CĐ bằng văn bản",
+      "exDate": "2026-12-14",
+      "recordDate": "2026-12-15",
+      "processDate": "",
+      "description": "Lấy ý kiến cổ đông bằng văn bản năm 2026"
+    },
+    {
+      "symbol": "DNT",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-14",
+      "recordDate": "2026-12-15",
+      "processDate": "2026-12-31",
+      "description": "Trả cổ tức năm 2026 bằng tiền 600 đồng/CP"
+    },
+    {
+      "symbol": "DRG",
+      "name": "Lấy ý kiến CĐ bằng văn bản",
+      "exDate": "2026-12-14",
+      "recordDate": "2026-12-15",
+      "processDate": "",
+      "description": "Lấy ý kiến cổ đông bằng văn bản năm 2026"
+    },
+    {
+      "symbol": "X26",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-14",
+      "recordDate": "2026-12-15",
+      "processDate": "2026-12-22",
+      "description": "Trả cổ tức năm 2025 bằng tiền 1000 đồng/CP"
+    },
+    {
+      "symbol": "VEA",
+      "name": "Họp ĐHCĐ bất thường",
+      "exDate": "2026-12-14",
+      "recordDate": "2026-12-15",
+      "processDate": "",
+      "description": "Họp ĐHCĐ bất thường năm 2027"
+    },
+    {
+      "symbol": "VTQ",
+      "name": "Lấy ý kiến CĐ bằng văn bản",
+      "exDate": "2026-12-14",
+      "recordDate": "2026-12-15",
+      "processDate": "",
+      "description": "Lấy ý kiến cổ đông bằng văn bản năm 2026"
+    },
+    {
+      "symbol": "LLM",
+      "name": "Trả cổ tức bằng cổ phiếu",
+      "exDate": "2026-12-14",
+      "recordDate": "2026-12-15",
+      "processDate": "",
+      "description": "Trả cổ tức năm 2025 bằng cổ phiếu tỷ lệ 1000000000:317009043"
+    },
+    {
+      "symbol": "UPC",
+      "name": "Lấy ý kiến CĐ bằng văn bản",
+      "exDate": "2026-12-14",
+      "recordDate": "2026-12-15",
+      "processDate": "",
+      "description": "Lấy ý kiến cổ đông bằng văn bản năm 2026"
+    },
+    {
+      "symbol": "KHX",
+      "name": "Phát hành thêm",
+      "exDate": "2026-12-15",
+      "recordDate": "2026-12-16",
+      "processDate": "",
+      "description": "Thực hiện quyền mua cổ phiếu phát hành thêm tỷ lệ 1:1 giá 10000 đồng/CP"
+    },
+    {
+      "symbol": "DVC",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-16",
+      "recordDate": "2026-12-17",
+      "processDate": "2027-01-11",
+      "description": "Trả cổ tức năm 2026 bằng tiền 1000 đồng/CP"
+    },
+    {
+      "symbol": "CNN",
+      "name": "Họp ĐHCĐ bất thường",
+      "exDate": "2026-12-16",
+      "recordDate": "2026-12-17",
+      "processDate": "",
+      "description": "Họp ĐHCĐ bất thường năm 2027"
+    },
+    {
+      "symbol": "E29",
+      "name": "Họp ĐHCĐ bất thường",
+      "exDate": "2026-12-16",
+      "recordDate": "2026-12-17",
+      "processDate": "",
+      "description": "Họp ĐHCĐ bất thường năm 2027"
+    },
+    {
+      "symbol": "DAE",
+      "name": "Họp ĐHCĐ bất thường",
+      "exDate": "2026-12-16",
+      "recordDate": "2026-12-17",
+      "processDate": "",
+      "description": "Họp ĐHCĐ bất thường năm 2026"
+    },
+    {
+      "symbol": "CPC",
+      "name": "Lấy ý kiến CĐ bằng văn bản",
+      "exDate": "2026-12-16",
+      "recordDate": "2026-12-17",
+      "processDate": "",
+      "description": "Lấy ý kiến cổ đông bằng văn bản năm 2026"
+    },
+    {
+      "symbol": "MPC",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-17",
+      "recordDate": "2026-12-18",
+      "processDate": "2026-12-25",
+      "description": "Trả cổ tức năm 2025 bằng tiền 500 đồng/CP"
+    },
+    {
+      "symbol": "SJG",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-17",
+      "recordDate": "2026-12-18",
+      "processDate": "2027-04-09",
+      "description": "Trả cổ tức năm 2026 bằng tiền 1000 đồng/CP"
+    },
+    {
+      "symbol": "VNM",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-17",
+      "recordDate": "2026-12-18",
+      "processDate": "2027-03-25",
+      "description": "Trả cổ tức đợt 2 năm 2026 bằng tiền 1500 đồng/CP"
+    },
+    {
+      "symbol": "NLG",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-17",
+      "recordDate": "2026-12-18",
+      "processDate": "2026-12-30",
+      "description": "Trả cổ tức năm 2026 bằng tiền 250 đồng/CP"
+    },
+    {
+      "symbol": "VNR",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-17",
+      "recordDate": "2026-12-18",
+      "processDate": "2027-01-15",
+      "description": "Trả cổ tức năm 2026 bằng tiền 1000 đồng/CP"
+    },
+    {
+      "symbol": "CX8",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-17",
+      "recordDate": "2026-12-18",
+      "processDate": "2027-01-22",
+      "description": "Trả cổ tức năm 2025 bằng tiền 100 đồng/CP"
+    },
+    {
+      "symbol": "HVT",
+      "name": "Họp ĐHCĐ bất thường",
+      "exDate": "2026-12-17",
+      "recordDate": "2026-12-18",
+      "processDate": "",
+      "description": "Họp ĐHCĐ bất thường năm 2027"
+    },
+    {
+      "symbol": "DBM",
+      "name": "Họp ĐHCĐ bất thường",
+      "exDate": "2026-12-18",
+      "recordDate": "2026-12-21",
+      "processDate": "",
+      "description": "Họp ĐHCĐ bất thường năm 2027"
+    },
+    {
+      "symbol": "SGD",
+      "name": "Họp ĐHCĐ thường niên",
+      "exDate": "2026-12-18",
+      "recordDate": "2026-12-21",
+      "processDate": "",
+      "description": "Họp ĐHCĐ thường niên năm 2027"
+    },
+    {
+      "symbol": "PNJ",
+      "name": "Họp ĐHCĐ bất thường",
+      "exDate": "2026-12-18",
+      "recordDate": "2026-12-21",
+      "processDate": "",
+      "description": "Họp ĐHCĐ bất thường năm 2027"
+    },
+    {
+      "symbol": "CAR",
+      "name": "Họp ĐHCĐ bất thường",
+      "exDate": "2026-12-21",
+      "recordDate": "2026-12-22",
+      "processDate": "",
+      "description": "Họp ĐHCĐ bất thường năm 2026 đợt 2"
+    },
+    {
+      "symbol": "POS",
+      "name": "Họp ĐHCĐ bất thường",
+      "exDate": "2026-12-22",
+      "recordDate": "2026-12-23",
+      "processDate": "",
+      "description": "Họp ĐHCĐ bất thường năm 2027"
+    },
+    {
+      "symbol": "DHG",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-24",
+      "recordDate": "2026-12-25",
+      "processDate": "2027-04-14",
+      "description": "Trả cổ tức năm 2026 bằng tiền 6000 đồng/CP"
+    },
+    {
+      "symbol": "TDB",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-24",
+      "recordDate": "2026-12-25",
+      "processDate": "2027-01-15",
+      "description": "Trả cổ tức đợt 2 năm 2026 bằng tiền 1500 đồng/CP"
+    },
+    {
+      "symbol": "L62",
+      "name": "Họp ĐHCĐ bất thường",
+      "exDate": "2026-12-24",
+      "recordDate": "2026-12-25",
+      "processDate": "",
+      "description": "Họp ĐHCĐ bất thường năm 2027"
+    },
+    {
+      "symbol": "SIV",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-25",
+      "recordDate": "2026-12-28",
+      "processDate": "2027-01-25",
+      "description": "Trả cổ tức năm 2026 bằng tiền 1000 đồng/CP"
+    },
+    {
+      "symbol": "SIV",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-27",
+      "recordDate": "2026-12-28",
+      "processDate": "2027-01-25",
+      "description": "Trả cổ tức năm 2026 bằng tiền 1000 đồng/CP"
+    },
+    {
+      "symbol": "SAB",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-28",
+      "recordDate": "2026-12-29",
+      "processDate": "2027-02-02",
+      "description": "Trả cổ tức năm 2026 bằng tiền 3000 đồng/CP"
+    },
+    {
+      "symbol": "QHD",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-29",
+      "recordDate": "2026-12-30",
+      "processDate": "2027-01-18",
+      "description": "Trả cổ tức năm 2026 bằng tiền 2000 đồng/CP"
+    },
+    {
+      "symbol": "SBH",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2026-12-31",
+      "recordDate": "2027-01-04",
+      "processDate": "2027-01-29",
+      "description": "Trả cổ tức năm 2026 bằng tiền 1000 đồng/CP"
+    },
+    {
+      "symbol": "NTH",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2027-01-04",
+      "recordDate": "2027-01-05",
+      "processDate": "2027-01-20",
+      "description": "Trả cổ tức đợt 3 năm 2026 bằng tiền 1000 đồng/CP"
+    },
+    {
+      "symbol": "NBC",
+      "name": "Họp ĐHCĐ bất thường",
+      "exDate": "2027-01-04",
+      "recordDate": "2027-01-05",
+      "processDate": "2027-01-29",
+      "description": "Họp ĐHCĐ bất thường năm 2027"
+    },
+    {
+      "symbol": "HNA",
+      "name": "Trả cổ tức bằng tiền mặt",
+      "exDate": "2027-01-04",
+      "recordDate": "2027-01-05",
+      "processDate": "2027-01-20",
+      "description": "Trả cổ tức năm 2025 bằng tiền 1600 đồng/CP"
+    }
+  ],
+  "pagination": {
+    "pageIndex": 1,
+    "pageSize": 1000,
+    "totalRecords": 40
+  }
+}

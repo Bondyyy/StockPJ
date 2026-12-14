@@ -1,0 +1,16 @@
+﻿symbol,event_type_raw,ex_date,record_date,process_date,published_date,ratio_raw,description,source_event_id,source,collected_at
+VCB,Họp ĐHCĐ thường niên,2022-03-25,2022-03-28,2022-04-29,2022-03-16,,VCB: Thông báo về ngày đăng ký cuối cùng tổ chức ĐHĐCĐ thường niên lần thứ 15 năm 2022,151938,vietstock,20261213T160801_876203Z
+VCB,Họp ĐHCĐ thường niên,2022-03-03,2022-03-04,2022-04-08,2022-02-19,,VCB: Thông báo ngày ĐKCC tổ chức ĐHĐCĐ thường niên năm 2022,150263,vietstock,20261213T160801_876203Z
+VCB,Niêm yết và giao dịch bổ sung,,,2022-01-26,2022-01-25,,VCB: Quyết định thay đổi đăng ký niêm yết,149054,vietstock,20261213T160801_876203Z
+VCB,Niêm yết và giao dịch bổ sung,,,2022-02-14,2022-01-28,,VCB: Thông báo về việc niêm yết và giao dịch cổ phiếu thay đổi niêm yết,149299,vietstock,20261213T160801_876203Z
+ACB,Trả cổ tức bằng tiền mặt,2024-05-31,2024-06-03,2024-06-13,2024-05-24,0.1,ACB: Thông báo ngày ĐKCC trả cổ tức năm 2023 bằng tiền và cổ phiếu,185209,vietstock,20261213T160801_876203Z
+ACB,Trả cổ tức bằng cổ phiếu,2024-05-31,2024-06-03,,2024-05-24,0.15,ACB: Thông báo ngày ĐKCC trả cổ tức năm 2023 bằng tiền và cổ phiếu,185210,vietstock,20261213T160801_876203Z
+ACB,Họp ĐHCĐ thường niên,2024-02-29,2024-03-01,2024-04-04,2024-02-19,,ACB: Thông báo về ngày ĐKCC tham dự ĐHĐCĐ thường niên 2024,180668,vietstock,20261213T160801_876203Z
+ACB,Niêm yết và giao dịch bổ sung,,,2024-10-25,2023-07-12,,ACB: Thông báo về việc niêm yết và giao dịch cổ phiếu thay đổi niêm yết,172798,vietstock,20261213T160801_876203Z
+ACB,Niêm yết và giao dịch bổ sung,,,2024-06-27,2024-06-26,,ACB: Quyết định thay đổi niêm yết,187124,vietstock,20261213T160801_876203Z
+ACB,Niêm yết và giao dịch bổ sung,,,2024-07-04,2024-06-28,,ACB: Thông báo về việc giao dịch cổ phiếu thay đổi đăng ký niêm yết,187318,vietstock,20261213T160801_876203Z
+ACB,Trả cổ tức bằng tiền mặt,2026-06-15,2026-06-16,2026-06-23,2026-06-05,0.07,ACB: Thông báo về ngày đăng ký cuối cùng trả cổ tức năm 2025 bằng tiền và bằng cổ phiếu,221513,vietstock,20261213T160801_876203Z
+ACB,Trả cổ tức bằng cổ phiếu,2026-06-15,2026-06-16,,2026-06-05,0.13,ACB: Thông báo về ngày đăng ký cuối cùng trả cổ tức năm 2025 bằng tiền và bằng cổ phiếu,221514,vietstock,20261213T160801_876203Z
+ACB,Họp ĐHCĐ thường niên,2026-02-27,2026-03-02,2026-04-09,2026-02-13,,ACB: Thông báo về ngày đăng ký cuối cùng tham dự ĐHĐCĐ thường niên năm 2026,215237,vietstock,20261213T160801_876203Z
+ACB,Niêm yết và giao dịch bổ sung,,,2026-07-10,2026-07-09,,ACB: Quyết định về việc thay đổi đăng ký niêm yết,223503,vietstock,20261213T160801_876203Z
+ACB,Niêm yết và giao dịch bổ sung,,,2026-07-21,2026-07-14,,ACB: Thông báo về việc niêm yết và giao dịch chứng khoán thay đổi niêm yết,223769,vietstock,20261213T160801_876203Z

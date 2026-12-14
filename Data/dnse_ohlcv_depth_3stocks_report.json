@@ -1,0 +1,2685 @@
+{
+  "requested_start": "2000-01-01",
+  "requested_end": "2026-12-10",
+  "window_days": 90,
+  "planned_windows": 330,
+  "completed_windows": 330,
+  "http_requests": 330,
+  "error_windows": 2,
+  "interrupted": false,
+  "partial": true,
+  "duplicate_keys_removed": 3,
+  "conflicting_duplicate_keys": 3,
+  "csv": "D:\\StockProject\\Data\\dnse_ohlcv_depth_3stocks_partial.csv",
+  "symbols": [
+    {
+      "symbol": "HPG",
+      "first_date": "2012-03-26",
+      "last_date": "2026-12-10",
+      "rows": 3607,
+      "span_years": 14.71,
+      "error_windows": 1,
+      "empty_windows": 50
+    },
+    {
+      "symbol": "ACB",
+      "first_date": "2012-03-20",
+      "last_date": "2026-12-10",
+      "rows": 3672,
+      "span_years": 14.72,
+      "error_windows": 0,
+      "empty_windows": 50
+    },
+    {
+      "symbol": "FPT",
+      "first_date": "2012-03-20",
+      "last_date": "2026-12-10",
+      "rows": 3611,
+      "span_years": 14.72,
+      "error_windows": 1,
+      "empty_windows": 50
+    }
+  ],
+  "windows": [
+    {
+      "symbol": "HPG",
+      "from": "2026-09-12",
+      "to": "2026-12-10",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2026-09-12",
+      "to": "2026-12-10",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2026-09-12",
+      "to": "2026-12-10",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2026-06-14",
+      "to": "2026-09-11",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2026-06-14",
+      "to": "2026-09-11",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2026-06-14",
+      "to": "2026-09-11",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2026-03-16",
+      "to": "2026-06-13",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2026-03-16",
+      "to": "2026-06-13",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2026-03-16",
+      "to": "2026-06-13",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2025-12-16",
+      "to": "2026-03-15",
+      "status": "OK",
+      "rows": 57,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2025-12-16",
+      "to": "2026-03-15",
+      "status": "OK",
+      "rows": 57,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2025-12-16",
+      "to": "2026-03-15",
+      "status": "OK",
+      "rows": 57,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2025-09-17",
+      "to": "2025-12-15",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2025-09-17",
+      "to": "2025-12-15",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2025-09-17",
+      "to": "2025-12-15",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2025-06-19",
+      "to": "2025-09-16",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2025-06-19",
+      "to": "2025-09-16",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2025-06-19",
+      "to": "2025-09-16",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2025-03-21",
+      "to": "2025-06-18",
+      "status": "OK",
+      "rows": 60,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2025-03-21",
+      "to": "2025-06-18",
+      "status": "OK",
+      "rows": 60,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2025-03-21",
+      "to": "2025-06-18",
+      "status": "OK",
+      "rows": 60,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2024-12-21",
+      "to": "2025-03-20",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2024-12-21",
+      "to": "2025-03-20",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2024-12-21",
+      "to": "2025-03-20",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2024-09-22",
+      "to": "2024-12-20",
+      "status": "OK",
+      "rows": 65,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2024-09-22",
+      "to": "2024-12-20",
+      "status": "OK",
+      "rows": 65,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2024-09-22",
+      "to": "2024-12-20",
+      "status": "OK",
+      "rows": 65,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2024-06-24",
+      "to": "2024-09-21",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2024-06-24",
+      "to": "2024-09-21",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2024-06-24",
+      "to": "2024-09-21",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2024-03-26",
+      "to": "2024-06-23",
+      "status": "OK",
+      "rows": 60,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2024-03-26",
+      "to": "2024-06-23",
+      "status": "OK",
+      "rows": 60,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2024-03-26",
+      "to": "2024-06-23",
+      "status": "OK",
+      "rows": 60,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2023-12-27",
+      "to": "2024-03-25",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2023-12-27",
+      "to": "2024-03-25",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2023-12-27",
+      "to": "2024-03-25",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2023-09-28",
+      "to": "2023-12-26",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2023-09-28",
+      "to": "2023-12-26",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2023-09-28",
+      "to": "2023-12-26",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2023-06-30",
+      "to": "2023-09-27",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2023-06-30",
+      "to": "2023-09-27",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2023-06-30",
+      "to": "2023-09-27",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2023-04-01",
+      "to": "2023-06-29",
+      "status": "OK",
+      "rows": 61,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2023-04-01",
+      "to": "2023-06-29",
+      "status": "OK",
+      "rows": 61,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2023-04-01",
+      "to": "2023-06-29",
+      "status": "OK",
+      "rows": 61,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2023-01-01",
+      "to": "2023-03-31",
+      "status": "OK",
+      "rows": 59,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2023-01-01",
+      "to": "2023-03-31",
+      "status": "OK",
+      "rows": 59,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2023-01-01",
+      "to": "2023-03-31",
+      "status": "OK",
+      "rows": 59,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2022-10-03",
+      "to": "2022-12-31",
+      "status": "OK",
+      "rows": 66,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2022-10-03",
+      "to": "2022-12-31",
+      "status": "OK",
+      "rows": 66,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2022-10-03",
+      "to": "2022-12-31",
+      "status": "OK",
+      "rows": 66,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2022-07-05",
+      "to": "2022-10-02",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2022-07-05",
+      "to": "2022-10-02",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2022-07-05",
+      "to": "2022-10-02",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2022-04-06",
+      "to": "2022-07-04",
+      "status": "OK",
+      "rows": 61,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2022-04-06",
+      "to": "2022-07-04",
+      "status": "OK",
+      "rows": 61,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2022-04-06",
+      "to": "2022-07-04",
+      "status": "OK",
+      "rows": 61,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2022-01-06",
+      "to": "2022-04-05",
+      "status": "OK",
+      "rows": 59,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2022-01-06",
+      "to": "2022-04-05",
+      "status": "OK",
+      "rows": 59,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2022-01-06",
+      "to": "2022-04-05",
+      "status": "OK",
+      "rows": 59,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2021-10-08",
+      "to": "2022-01-05",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2021-10-08",
+      "to": "2022-01-05",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2021-10-08",
+      "to": "2022-01-05",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2021-07-10",
+      "to": "2021-10-07",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2021-07-10",
+      "to": "2021-10-07",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2021-07-10",
+      "to": "2021-10-07",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2021-04-11",
+      "to": "2021-07-09",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2021-04-11",
+      "to": "2021-07-09",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2021-04-11",
+      "to": "2021-07-09",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2021-01-11",
+      "to": "2021-04-10",
+      "status": "OK",
+      "rows": 60,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2021-01-11",
+      "to": "2021-04-10",
+      "status": "OK",
+      "rows": 60,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2021-01-11",
+      "to": "2021-04-10",
+      "status": "OK",
+      "rows": 60,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2020-10-13",
+      "to": "2021-01-10",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2020-10-13",
+      "to": "2021-01-10",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2020-10-13",
+      "to": "2021-01-10",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2020-07-15",
+      "to": "2020-10-12",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2020-07-15",
+      "to": "2020-10-12",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2020-07-15",
+      "to": "2020-10-12",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2020-04-16",
+      "to": "2020-07-14",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2020-04-16",
+      "to": "2020-07-14",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2020-04-16",
+      "to": "2020-07-14",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2020-01-17",
+      "to": "2020-04-15",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2020-01-17",
+      "to": "2020-04-15",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2020-01-17",
+      "to": "2020-04-15",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2019-10-19",
+      "to": "2020-01-16",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2019-10-19",
+      "to": "2020-01-16",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2019-10-19",
+      "to": "2020-01-16",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2019-07-21",
+      "to": "2019-10-18",
+      "status": "ERROR",
+      "rows": 0,
+      "error": "Invalid OHLCV values"
+    },
+    {
+      "symbol": "ACB",
+      "from": "2019-07-21",
+      "to": "2019-10-18",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2019-07-21",
+      "to": "2019-10-18",
+      "status": "ERROR",
+      "rows": 0,
+      "error": "Invalid OHLCV values"
+    },
+    {
+      "symbol": "HPG",
+      "from": "2019-04-22",
+      "to": "2019-07-20",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2019-04-22",
+      "to": "2019-07-20",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2019-04-22",
+      "to": "2019-07-20",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2019-01-22",
+      "to": "2019-04-21",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2019-01-22",
+      "to": "2019-04-21",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2019-01-22",
+      "to": "2019-04-21",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2018-10-24",
+      "to": "2019-01-21",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2018-10-24",
+      "to": "2019-01-21",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2018-10-24",
+      "to": "2019-01-21",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2018-07-26",
+      "to": "2018-10-23",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2018-07-26",
+      "to": "2018-10-23",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2018-07-26",
+      "to": "2018-10-23",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2018-04-27",
+      "to": "2018-07-25",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2018-04-27",
+      "to": "2018-07-25",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2018-04-27",
+      "to": "2018-07-25",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2018-01-27",
+      "to": "2018-04-26",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2018-01-27",
+      "to": "2018-04-26",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2018-01-27",
+      "to": "2018-04-26",
+      "status": "OK",
+      "rows": 58,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2017-10-29",
+      "to": "2018-01-26",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2017-10-29",
+      "to": "2018-01-26",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2017-10-29",
+      "to": "2018-01-26",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2017-07-31",
+      "to": "2017-10-28",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2017-07-31",
+      "to": "2017-10-28",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2017-07-31",
+      "to": "2017-10-28",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2017-05-02",
+      "to": "2017-07-30",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2017-05-02",
+      "to": "2017-07-30",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2017-05-02",
+      "to": "2017-07-30",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2017-02-01",
+      "to": "2017-05-01",
+      "status": "OK",
+      "rows": 61,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2017-02-01",
+      "to": "2017-05-01",
+      "status": "OK",
+      "rows": 61,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2017-02-01",
+      "to": "2017-05-01",
+      "status": "OK",
+      "rows": 61,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2016-11-03",
+      "to": "2017-01-31",
+      "status": "OK",
+      "rows": 59,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2016-11-03",
+      "to": "2017-01-31",
+      "status": "OK",
+      "rows": 59,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2016-11-03",
+      "to": "2017-01-31",
+      "status": "OK",
+      "rows": 59,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2016-08-05",
+      "to": "2016-11-02",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2016-08-05",
+      "to": "2016-11-02",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2016-08-05",
+      "to": "2016-11-02",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2016-05-07",
+      "to": "2016-08-04",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2016-05-07",
+      "to": "2016-08-04",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2016-05-07",
+      "to": "2016-08-04",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2016-02-07",
+      "to": "2016-05-06",
+      "status": "OK",
+      "rows": 57,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2016-02-07",
+      "to": "2016-05-06",
+      "status": "OK",
+      "rows": 57,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2016-02-07",
+      "to": "2016-05-06",
+      "status": "OK",
+      "rows": 57,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2015-11-09",
+      "to": "2016-02-06",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2015-11-09",
+      "to": "2016-02-06",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2015-11-09",
+      "to": "2016-02-06",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2015-08-11",
+      "to": "2015-11-08",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2015-08-11",
+      "to": "2015-11-08",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2015-08-11",
+      "to": "2015-11-08",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2015-05-13",
+      "to": "2015-08-10",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2015-05-13",
+      "to": "2015-08-10",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2015-05-13",
+      "to": "2015-08-10",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2015-02-12",
+      "to": "2015-05-12",
+      "status": "OK",
+      "rows": 54,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2015-02-12",
+      "to": "2015-05-12",
+      "status": "OK",
+      "rows": 54,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2015-02-12",
+      "to": "2015-05-12",
+      "status": "OK",
+      "rows": 54,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2014-11-14",
+      "to": "2015-02-11",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2014-11-14",
+      "to": "2015-02-11",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2014-11-14",
+      "to": "2015-02-11",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2014-08-16",
+      "to": "2014-11-13",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2014-08-16",
+      "to": "2014-11-13",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2014-08-16",
+      "to": "2014-11-13",
+      "status": "OK",
+      "rows": 62,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2014-05-18",
+      "to": "2014-08-15",
+      "status": "OK",
+      "rows": 65,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2014-05-18",
+      "to": "2014-08-15",
+      "status": "OK",
+      "rows": 65,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2014-05-18",
+      "to": "2014-08-15",
+      "status": "OK",
+      "rows": 65,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2014-02-17",
+      "to": "2014-05-17",
+      "status": "OK",
+      "rows": 61,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2014-02-17",
+      "to": "2014-05-17",
+      "status": "OK",
+      "rows": 61,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2014-02-17",
+      "to": "2014-05-17",
+      "status": "OK",
+      "rows": 61,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2013-11-19",
+      "to": "2014-02-16",
+      "status": "OK",
+      "rows": 56,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2013-11-19",
+      "to": "2014-02-16",
+      "status": "OK",
+      "rows": 56,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2013-11-19",
+      "to": "2014-02-16",
+      "status": "OK",
+      "rows": 56,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2013-08-21",
+      "to": "2013-11-18",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2013-08-21",
+      "to": "2013-11-18",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2013-08-21",
+      "to": "2013-11-18",
+      "status": "OK",
+      "rows": 63,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2013-05-23",
+      "to": "2013-08-20",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2013-05-23",
+      "to": "2013-08-20",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2013-05-23",
+      "to": "2013-08-20",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2013-02-22",
+      "to": "2013-05-22",
+      "status": "OK",
+      "rows": 60,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2013-02-22",
+      "to": "2013-05-22",
+      "status": "OK",
+      "rows": 60,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2013-02-22",
+      "to": "2013-05-22",
+      "status": "OK",
+      "rows": 60,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2012-11-24",
+      "to": "2013-02-21",
+      "status": "OK",
+      "rows": 57,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2012-11-24",
+      "to": "2013-02-21",
+      "status": "OK",
+      "rows": 57,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2012-11-24",
+      "to": "2013-02-21",
+      "status": "OK",
+      "rows": 57,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2012-08-26",
+      "to": "2012-11-23",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2012-08-26",
+      "to": "2012-11-23",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2012-08-26",
+      "to": "2012-11-23",
+      "status": "OK",
+      "rows": 64,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2012-05-28",
+      "to": "2012-08-25",
+      "status": "OK",
+      "rows": 65,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2012-05-28",
+      "to": "2012-08-25",
+      "status": "OK",
+      "rows": 65,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2012-05-28",
+      "to": "2012-08-25",
+      "status": "OK",
+      "rows": 65,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2012-02-28",
+      "to": "2012-05-27",
+      "status": "OK",
+      "rows": 42,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2012-02-28",
+      "to": "2012-05-27",
+      "status": "OK",
+      "rows": 46,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2012-02-28",
+      "to": "2012-05-27",
+      "status": "OK",
+      "rows": 46,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2011-11-30",
+      "to": "2012-02-27",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2011-11-30",
+      "to": "2012-02-27",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2011-11-30",
+      "to": "2012-02-27",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2011-09-01",
+      "to": "2011-11-29",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2011-09-01",
+      "to": "2011-11-29",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2011-09-01",
+      "to": "2011-11-29",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2011-06-03",
+      "to": "2011-08-31",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2011-06-03",
+      "to": "2011-08-31",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2011-06-03",
+      "to": "2011-08-31",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2011-03-05",
+      "to": "2011-06-02",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2011-03-05",
+      "to": "2011-06-02",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2011-03-05",
+      "to": "2011-06-02",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2010-12-05",
+      "to": "2011-03-04",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2010-12-05",
+      "to": "2011-03-04",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2010-12-05",
+      "to": "2011-03-04",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2010-09-06",
+      "to": "2010-12-04",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2010-09-06",
+      "to": "2010-12-04",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2010-09-06",
+      "to": "2010-12-04",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2010-06-08",
+      "to": "2010-09-05",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2010-06-08",
+      "to": "2010-09-05",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2010-06-08",
+      "to": "2010-09-05",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2010-03-10",
+      "to": "2010-06-07",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2010-03-10",
+      "to": "2010-06-07",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2010-03-10",
+      "to": "2010-06-07",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2009-12-10",
+      "to": "2010-03-09",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2009-12-10",
+      "to": "2010-03-09",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2009-12-10",
+      "to": "2010-03-09",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2009-09-11",
+      "to": "2009-12-09",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2009-09-11",
+      "to": "2009-12-09",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2009-09-11",
+      "to": "2009-12-09",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2009-06-13",
+      "to": "2009-09-10",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2009-06-13",
+      "to": "2009-09-10",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2009-06-13",
+      "to": "2009-09-10",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2009-03-15",
+      "to": "2009-06-12",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2009-03-15",
+      "to": "2009-06-12",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2009-03-15",
+      "to": "2009-06-12",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2008-12-15",
+      "to": "2009-03-14",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2008-12-15",
+      "to": "2009-03-14",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2008-12-15",
+      "to": "2009-03-14",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2008-09-16",
+      "to": "2008-12-14",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2008-09-16",
+      "to": "2008-12-14",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2008-09-16",
+      "to": "2008-12-14",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2008-06-18",
+      "to": "2008-09-15",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2008-06-18",
+      "to": "2008-09-15",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2008-06-18",
+      "to": "2008-09-15",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2008-03-20",
+      "to": "2008-06-17",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2008-03-20",
+      "to": "2008-06-17",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2008-03-20",
+      "to": "2008-06-17",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2007-12-21",
+      "to": "2008-03-19",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2007-12-21",
+      "to": "2008-03-19",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2007-12-21",
+      "to": "2008-03-19",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2007-09-22",
+      "to": "2007-12-20",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2007-09-22",
+      "to": "2007-12-20",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2007-09-22",
+      "to": "2007-12-20",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2007-06-24",
+      "to": "2007-09-21",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2007-06-24",
+      "to": "2007-09-21",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2007-06-24",
+      "to": "2007-09-21",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2007-03-26",
+      "to": "2007-06-23",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2007-03-26",
+      "to": "2007-06-23",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2007-03-26",
+      "to": "2007-06-23",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2006-12-26",
+      "to": "2007-03-25",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2006-12-26",
+      "to": "2007-03-25",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2006-12-26",
+      "to": "2007-03-25",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2006-09-27",
+      "to": "2006-12-25",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2006-09-27",
+      "to": "2006-12-25",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2006-09-27",
+      "to": "2006-12-25",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2006-06-29",
+      "to": "2006-09-26",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2006-06-29",
+      "to": "2006-09-26",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2006-06-29",
+      "to": "2006-09-26",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2006-03-31",
+      "to": "2006-06-28",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2006-03-31",
+      "to": "2006-06-28",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2006-03-31",
+      "to": "2006-06-28",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2005-12-31",
+      "to": "2006-03-30",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2005-12-31",
+      "to": "2006-03-30",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2005-12-31",
+      "to": "2006-03-30",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2005-10-02",
+      "to": "2005-12-30",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2005-10-02",
+      "to": "2005-12-30",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2005-10-02",
+      "to": "2005-12-30",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2005-07-04",
+      "to": "2005-10-01",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2005-07-04",
+      "to": "2005-10-01",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2005-07-04",
+      "to": "2005-10-01",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2005-04-05",
+      "to": "2005-07-03",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2005-04-05",
+      "to": "2005-07-03",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2005-04-05",
+      "to": "2005-07-03",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2005-01-05",
+      "to": "2005-04-04",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2005-01-05",
+      "to": "2005-04-04",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2005-01-05",
+      "to": "2005-04-04",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2004-10-07",
+      "to": "2005-01-04",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2004-10-07",
+      "to": "2005-01-04",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2004-10-07",
+      "to": "2005-01-04",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2004-07-09",
+      "to": "2004-10-06",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2004-07-09",
+      "to": "2004-10-06",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2004-07-09",
+      "to": "2004-10-06",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2004-04-10",
+      "to": "2004-07-08",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2004-04-10",
+      "to": "2004-07-08",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2004-04-10",
+      "to": "2004-07-08",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2004-01-11",
+      "to": "2004-04-09",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2004-01-11",
+      "to": "2004-04-09",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2004-01-11",
+      "to": "2004-04-09",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2003-10-13",
+      "to": "2004-01-10",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2003-10-13",
+      "to": "2004-01-10",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2003-10-13",
+      "to": "2004-01-10",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2003-07-15",
+      "to": "2003-10-12",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2003-07-15",
+      "to": "2003-10-12",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2003-07-15",
+      "to": "2003-10-12",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2003-04-16",
+      "to": "2003-07-14",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2003-04-16",
+      "to": "2003-07-14",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2003-04-16",
+      "to": "2003-07-14",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2003-01-16",
+      "to": "2003-04-15",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2003-01-16",
+      "to": "2003-04-15",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2003-01-16",
+      "to": "2003-04-15",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2002-10-18",
+      "to": "2003-01-15",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2002-10-18",
+      "to": "2003-01-15",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2002-10-18",
+      "to": "2003-01-15",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2002-07-20",
+      "to": "2002-10-17",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2002-07-20",
+      "to": "2002-10-17",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2002-07-20",
+      "to": "2002-10-17",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2002-04-21",
+      "to": "2002-07-19",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2002-04-21",
+      "to": "2002-07-19",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2002-04-21",
+      "to": "2002-07-19",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2002-01-21",
+      "to": "2002-04-20",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2002-01-21",
+      "to": "2002-04-20",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2002-01-21",
+      "to": "2002-04-20",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2001-10-23",
+      "to": "2002-01-20",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2001-10-23",
+      "to": "2002-01-20",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2001-10-23",
+      "to": "2002-01-20",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2001-07-25",
+      "to": "2001-10-22",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2001-07-25",
+      "to": "2001-10-22",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2001-07-25",
+      "to": "2001-10-22",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2001-04-26",
+      "to": "2001-07-24",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2001-04-26",
+      "to": "2001-07-24",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2001-04-26",
+      "to": "2001-07-24",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2001-01-26",
+      "to": "2001-04-25",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2001-01-26",
+      "to": "2001-04-25",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2001-01-26",
+      "to": "2001-04-25",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2000-10-28",
+      "to": "2001-01-25",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2000-10-28",
+      "to": "2001-01-25",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2000-10-28",
+      "to": "2001-01-25",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2000-07-30",
+      "to": "2000-10-27",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2000-07-30",
+      "to": "2000-10-27",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2000-07-30",
+      "to": "2000-10-27",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2000-05-01",
+      "to": "2000-07-29",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2000-05-01",
+      "to": "2000-07-29",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2000-05-01",
+      "to": "2000-07-29",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2000-02-01",
+      "to": "2000-04-30",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2000-02-01",
+      "to": "2000-04-30",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2000-02-01",
+      "to": "2000-04-30",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "HPG",
+      "from": "2000-01-01",
+      "to": "2000-01-31",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "ACB",
+      "from": "2000-01-01",
+      "to": "2000-01-31",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    },
+    {
+      "symbol": "FPT",
+      "from": "2000-01-01",
+      "to": "2000-01-31",
+      "status": "NO_DATA",
+      "rows": 0,
+      "pages": 1
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "mode": "targeted",
+  "planned_tests": 18,
+  "completed_tests": 18,
+  "http_requests": 18,
+  "interrupted": false,
+  "failed_tests": 0,
+  "baseline_present": true,
+  "invalid_observations": 6,
+  "invalid_distinct_rows": 3,
+  "conflicting_valid_keys": 0,
+  "changed_vs_old_keys": 0,
+  "2019_candidates_by_symbol": {
+    "ACB": 64,
+    "FPT": 63,
+    "HPG": 62
+  },
+  "2019_new_keys_by_symbol": {
+    "FPT": 63,
+    "HPG": 62
+  },
+  "invalid_details": [
+    {
+      "symbol": "HPG",
+      "date": "2019-08-07",
+      "timestamp": 1565136000,
+      "open": 6.64,
+      "high": 6.82,
+      "low": 6.71,
+      "close": 6.8,
+      "volume": 3485020,
+      "test": "original_2019_HPG",
+      "page": 1,
+      "issue": "LOW_TOO_HIGH;"
+    },
+    {
+      "symbol": "HPG",
+      "date": "2019-09-04",
+      "timestamp": 1567555200,
+      "open": 6.84,
+      "high": 6.71,
+      "low": 6.63,
+      "close": 6.66,
+      "volume": 5849460,
+      "test": "original_2019_HPG",
+      "page": 1,
+      "issue": "HIGH_TOO_LOW;"
+    },
+    {
+      "symbol": "FPT",
+      "date": "2019-08-07",
+      "timestamp": 1565136000,
+      "open": 15.0,
+      "high": 15.47,
+      "low": 15.22,
+      "close": 15.47,
+      "volume": 1246410,
+      "test": "original_2019_FPT",
+      "page": 1,
+      "issue": "LOW_TOO_HIGH;"
+    }
+  ],
+  "conflicting_details": [],
+  "changed_vs_old_details": [],
+  "events": [
+    {
+      "symbol": "HPG",
+      "before": "2026-05-22",
+      "ex_date": "2026-05-25",
+      "stock_ratio": 0.1,
+      "cash_thousand_vnd": 0.0,
+      "reference_raw_before": 26.35,
+      "reference_raw_after": 24.1,
+      "dnse_before_closes": [
+        23.95
+      ],
+      "dnse_before_to_raw_ratios": [
+        0.908918
+      ],
+      "dnse_after_closes": [
+        24.1
+      ],
+      "dnse_after_to_raw_ratios": [
+        1.0
+      ],
+      "theoretical_ex_reference_thousand_vnd": 23.9545,
+      "observed_return_pct": 0.6263,
+      "raw_reference_return_pct": -8.5389,
+      "event_neutral_reference_return_pct": 0.6074
+    },
+    {
+      "symbol": "ACB",
+      "before": "2026-06-12",
+      "ex_date": "2026-06-15",
+      "stock_ratio": 0.13,
+      "cash_thousand_vnd": 0.7,
+      "reference_raw_before": 26.5,
+      "reference_raw_after": 22.75,
+      "dnse_before_closes": [
+        22.83
+      ],
+      "dnse_before_to_raw_ratios": [
+        0.861509
+      ],
+      "dnse_after_closes": [
+        22.75
+      ],
+      "dnse_after_to_raw_ratios": [
+        1.0
+      ],
+      "theoretical_ex_reference_thousand_vnd": 22.8319,
+      "observed_return_pct": -0.3504,
+      "raw_reference_return_pct": -14.1509,
+      "event_neutral_reference_return_pct": -0.3587
+    },
+    {
+      "symbol": "FPT",
+      "before": "2026-09-18",
+      "ex_date": "2026-09-21",
+      "stock_ratio": 0.1,
+      "cash_thousand_vnd": 0.0,
+      "reference_raw_before": 71.7,
+      "reference_raw_after": 66.4,
+      "dnse_before_closes": [
+        63.72
+      ],
+      "dnse_before_to_raw_ratios": [
+        0.888703
+      ],
+      "dnse_after_closes": [
+        64.91
+      ],
+      "dnse_after_to_raw_ratios": [
+        0.97756
+      ],
+      "theoretical_ex_reference_thousand_vnd": 65.1818,
+      "observed_return_pct": 1.8675,
+      "raw_reference_return_pct": -7.3919,
+      "event_neutral_reference_return_pct": 1.8689
+    }
+  ],
+  "tests": [
+    {
+      "test": "original_2019_HPG",
+      "symbol": "HPG",
+      "from": "2019-07-21",
+      "to": "2019-10-18",
+      "status": "OK",
+      "rows": 64
+    },
+    {
+      "test": "split_2019_HPG_2019-07-21",
+      "symbol": "HPG",
+      "from": "2019-07-21",
+      "to": "2019-08-19",
+      "status": "OK",
+      "rows": 21
+    },
+    {
+      "test": "split_2019_HPG_2019-08-20",
+      "symbol": "HPG",
+      "from": "2019-08-20",
+      "to": "2019-09-18",
+      "status": "OK",
+      "rows": 21
+    },
+    {
+      "test": "split_2019_HPG_2019-09-19",
+      "symbol": "HPG",
+      "from": "2019-09-19",
+      "to": "2019-10-18",
+      "status": "OK",
+      "rows": 22
+    },
+    {
+      "test": "original_2019_ACB",
+      "symbol": "ACB",
+      "from": "2019-07-21",
+      "to": "2019-10-18",
+      "status": "OK",
+      "rows": 64
+    },
+    {
+      "test": "split_2019_ACB_2019-07-21",
+      "symbol": "ACB",
+      "from": "2019-07-21",
+      "to": "2019-08-19",
+      "status": "OK",
+      "rows": 21
+    },
+    {
+      "test": "split_2019_ACB_2019-08-20",
+      "symbol": "ACB",
+      "from": "2019-08-20",
+      "to": "2019-09-18",
+      "status": "OK",
+      "rows": 21
+    },
+    {
+      "test": "split_2019_ACB_2019-09-19",
+      "symbol": "ACB",
+      "from": "2019-09-19",
+      "to": "2019-10-18",
+      "status": "OK",
+      "rows": 22
+    },
+    {
+      "test": "original_2019_FPT",
+      "symbol": "FPT",
+      "from": "2019-07-21",
+      "to": "2019-10-18",
+      "status": "OK",
+      "rows": 64
+    },
+    {
+      "test": "split_2019_FPT_2019-07-21",
+      "symbol": "FPT",
+      "from": "2019-07-21",
+      "to": "2019-08-19",
+      "status": "OK",
+      "rows": 21
+    },
+    {
+      "test": "split_2019_FPT_2019-08-20",
+      "symbol": "FPT",
+      "from": "2019-08-20",
+      "to": "2019-09-18",
+      "status": "OK",
+      "rows": 21
+    },
+    {
+      "test": "split_2019_FPT_2019-09-19",
+      "symbol": "FPT",
+      "from": "2019-09-19",
+      "to": "2019-10-18",
+      "status": "OK",
+      "rows": 22
+    },
+    {
+      "test": "event_HPG",
+      "symbol": "HPG",
+      "from": "2026-05-19",
+      "to": "2026-05-28",
+      "status": "OK",
+      "rows": 8
+    },
+    {
+      "test": "event_ACB",
+      "symbol": "ACB",
+      "from": "2026-06-09",
+      "to": "2026-06-18",
+      "status": "OK",
+      "rows": 8
+    },
+    {
+      "test": "event_FPT",
+      "symbol": "FPT",
+      "from": "2026-09-15",
+      "to": "2026-09-24",
+      "status": "OK",
+      "rows": 8
+    },
+    {
+      "test": "earliest_HPG",
+      "symbol": "HPG",
+      "from": "2012-02-28",
+      "to": "2012-05-27",
+      "status": "OK",
+      "rows": 42
+    },
+    {
+      "test": "earliest_ACB",
+      "symbol": "ACB",
+      "from": "2012-02-28",
+      "to": "2012-05-27",
+      "status": "OK",
+      "rows": 46
+    },
+    {
+      "test": "earliest_FPT",
+      "symbol": "FPT",
+      "from": "2012-02-28",
+      "to": "2012-05-27",
+      "status": "OK",
+      "rows": 46
+    }
+  ]
+}

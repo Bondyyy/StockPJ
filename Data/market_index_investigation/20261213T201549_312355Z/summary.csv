@@ -1,0 +1,11 @@
+﻿index_symbol,rows,earliest,latest,recent_status,full_windows_attempted,full_windows_ok,full_windows_no_data,full_windows_other,invalid_observations,conflict_rows,zero_volume_rows
+VNINDEX,3800,2007-04-02,2026-12-11,OK,61,52,0,9,15,0,0
+VN30,1615,2020-05-11,2026-12-11,OK,61,27,34,0,0,0,0
+VN100,322,2025-08-27,2026-12-11,OK,61,6,55,0,0,0,0
+HNX,111,2020-05-11,2026-12-11,OK,0,0,0,0,0,0,0
+UPCOM,52,2020-05-11,2026-12-11,OK,0,0,0,0,0,0,0
+HNX30,111,2020-05-11,2026-12-11,OK,0,0,0,0,0,0,0
+VNXALLSHARE,50,2020-05-11,2026-12-11,OK,0,0,0,0,0,0,0
+VNDIVIDEND,19,2026-11-16,2026-12-11,OK,0,0,0,0,0,0,0
+VN50GROWTH,19,2026-11-16,2026-12-11,OK,0,0,0,0,0,0,0
+VNMITECH,19,2026-11-16,2026-12-11,OK,0,0,0,0,0,0,0
